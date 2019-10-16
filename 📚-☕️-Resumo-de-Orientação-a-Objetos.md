@@ -22,4 +22,3 @@ Funcionario funcionario = new Funcionario();
 _É o mecanismo pelo qual o código definido na superclasse possa ser reutilizado na subclasse, aproveitando os atributos e métodos._
 
 _Exemplo: Subclasse Gerente herdando a superclasse Funcionário, **reescrita (sobrescrevendo, override)**._
-
