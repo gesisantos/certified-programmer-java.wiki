@@ -23,5 +23,3 @@ _É o mecanismo pelo qual o código definido na superclasse possa ser reutilizad
 
 _Exemplo: Subclasse Gerente herdando a superclasse Funcionário, **reescrita (sobrescrevendo, override)**._
 
-
-
