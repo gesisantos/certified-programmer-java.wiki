@@ -187,7 +187,7 @@ public final class Funcionario { }
 
 * _Em Java não é possível que uma classe faça herança de múltiplas classes (Herança múltipla)._
 
-_O motivo disso, se que uma classe herdasse outras duas classes, entretanto essas duas classes herdadas possuem métodos com a mesma assinatura porém com implementações diferentes, a subclasse não saberia qual implementação do método ela deveria usar._
+_O motivo disso é que se uma classe herdasse outras duas classes, entretanto essas duas classes herdadas possuem métodos com a mesma assinatura porém com implementações diferentes, a subclasse não saberia qual implementação do método ela deveria usar._
 
 * _Uma classe pode implementar mais de uma interface, separado por vírgula._
 ```java
