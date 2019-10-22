@@ -213,11 +213,27 @@ class Person {
    //...
 }
 ```
-Se a classe Cliente está no pacote contas, ela deverá estar no diretório com o mesmo nome: contas. 
-Se ela se localiza no pacote br.com.company.contas, significa que está no diretório br/com/company/contas.
+_Se a classe Cliente está no pacote contas, ela deverá estar no diretório com o mesmo nome: contas. _
+_Se ela se localiza no pacote br.com.company.contas, significa que está no diretório br/com/company/contas._
 ```java
 package br.com.company.contas;
 class Cliente {
    // ...
+}
+```
+* **Diferença entre Import e Herança** - 
+
+_Herança quando há relação de **É UM**. Exemplo: Gerente **É UM** Funcionário, portanto há uma relação de herança._
+```java
+class Gerente extends Funcionario {
+   // ...
+}
+```
+
+_import quando há relação de TEM UM. Exemplo: Pessoa **TEM UM** Endereço, portanto utilizamos o import._
+```java
+import Endereco;
+public class Pessoa {
+   private Endereco endereco;
 }
 ```
