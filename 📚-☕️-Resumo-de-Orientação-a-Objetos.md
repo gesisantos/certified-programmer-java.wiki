@@ -201,3 +201,23 @@ public interface SubInterface extends Interface1, Interface2 { }
 ```
 
 * _Não é possível marcar uma classe como abstract e final ao mesmo tempo, pois elas têm significados quase que opostos. Uma classe abstract precisa ser subclassificada, enquanto que uma classe final não deve ser subclassificada._
+
+* **Package** - _É uma unidade de organização de código, assim podemos separar as diversas classes, interfaces e exceções relacionadas que temos em nossos projeto._
+_Os diretórios estão diretamente relacionados aos pacotes e costumam agrupar classes de funcionalidades similares ou relacionadas._
+_Todas as classes pertencem a um pacote, sendo que, caso o pacote não seja explicitamente declarado, a classe fará parte do default package._
+_Vale lembrar que java é case sensitive e Class é o nome de uma classe e_
+_não podemos usá-lo para definir uma nova classe._
+```java
+// no package => package "default"
+class Person {
+   //...
+}
+```
+Se a classe Cliente está no pacote contas, ela deverá estar no diretório com o mesmo nome: contas. 
+Se ela se localiza no pacote br.com.company.contas, significa que está no diretório br/com/company/contas.
+```java
+package br.com.company.contas;
+class Cliente {
+   // ...
+}
+```
