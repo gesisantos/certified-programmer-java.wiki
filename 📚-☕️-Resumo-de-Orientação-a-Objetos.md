@@ -221,7 +221,7 @@ class Cliente {
    // ...
 }
 ```
-* **Diferença entre Import e Herança** - 
+* **Diferença entre Import e Herança**  
 
 _Herança quando há relação de **É UM**. Exemplo: Gerente **É UM** Funcionário, portanto há uma relação de herança._
 ```java
@@ -230,10 +230,15 @@ class Gerente extends Funcionario {
 }
 ```
 
-_import quando há relação de TEM UM. Exemplo: Pessoa **TEM UM** Endereço, portanto utilizamos o import._
+_import quando há relação de **TEM UM**. Exemplo: Pessoa **TEM UM** Endereço, portanto utilizamos o import._
 ```java
 import Endereco;
 public class Pessoa {
    private Endereco endereco;
 }
+```
+
+* **Import static** - _Importa apenas métodos e atributos estáticos de uma classe, usando a palavra-chave static juntamente com o import._
+```java
+import static model.Utils.*; // import static
 ```
